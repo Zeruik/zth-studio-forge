@@ -1,6 +1,6 @@
 {
   "product": "forge",
-  "version": "3.0.1",
+  "version": "3.1.0",
   "files": [
     {
       "path": ".gitattributes",
@@ -54,13 +54,13 @@
     },
     {
       "path": "NEXT-RELEASE.md",
-      "size": 1236,
-      "sha256": "a229f639d433229b49fdbff0f0c754d61737dc436809b17b923d93bd8e06d695"
+      "size": 1611,
+      "sha256": "8a2e1bd78b0b092dd746c8041162251c9ddef1f69a7f4080a06adb58e8dd25a5"
     },
     {
       "path": "README.md",
-      "size": 8313,
-      "sha256": "584f92a04f141bc53f0ec324a6f30c610081870c29439cadad62a1adee0b09ce"
+      "size": 8902,
+      "sha256": "bef9a44297483dfb2b85f5aa52c45058e3553791f254c67adbc13a22b9879553"
     },
     {
       "path": "THIRD-PARTY.md",
@@ -70,7 +70,7 @@
     {
       "path": "app.js",
       "size": 22221,
-      "sha256": "bbeab2229d8b59625c477faccaec153af00946516d3e232cb7880f964ac7a825"
+      "sha256": "3ca42027f776732eeab703edaf3284315f49ec3568d333b86d737ca7a91413ca"
     },
     {
       "path": "assets/fonts/NotoSansSC.ttf",
@@ -154,13 +154,13 @@
     },
     {
       "path": "dataset-tools.css",
-      "size": 1771,
-      "sha256": "4cb19f649681180dc4d38b3f1c2d7af3e08a07f24ac58b7a494ee38d5b4a74c0"
+      "size": 3259,
+      "sha256": "2f52a56ca4f9e601fd29881fad21d9f175a08160d86aea17d0f2a6958e59c51c"
     },
     {
       "path": "dataset-ui.js",
-      "size": 13437,
-      "sha256": "62913b5d802f5bccb7ab2568c580525d87a87e26ac1c1710ea761a85af2dc27d"
+      "size": 19972,
+      "sha256": "e3e5f0e645ec25cd4072945b841ff9ec28f113c8ebaee44e3105bcb190abec29"
     },
     {
       "path": "desktop-shell.cjs",
@@ -215,7 +215,7 @@
     {
       "path": "index.html",
       "size": 2222,
-      "sha256": "8dae9e2f95a54b9257f99e64a1a1701b13feb7249a164b246d33ba4093766318"
+      "sha256": "8e18d1ffc8d7ff088a4072e3786bc5399cf51f833c5f9a54a9d2f85d0b8d1fbe"
     },
     {
       "path": "installer-template.cjs",
@@ -245,7 +245,7 @@
     {
       "path": "package.json",
       "size": 148,
-      "sha256": "8b6a5840029dc80e6c0e566f23a2f3aa89557795a73e2f3a9744573c2a52f678"
+      "sha256": "7a210de49a76c79640d0d0c8def9bcbce5e64e334aa2a916f8ff6193dba4483a"
     },
     {
       "path": "platform.cjs",
@@ -260,7 +260,7 @@
     {
       "path": "product.json",
       "size": 542,
-      "sha256": "fdb915306bca08aab26992918e50f53cd164fdf78e56aea0da6afcaac43f3282"
+      "sha256": "5accffb5fae5dfe6dbc7be98b684b3e66502e82c0526f274e006545fdf10fbcf"
     },
     {
       "path": "profile-directory.cjs",
@@ -269,8 +269,8 @@
     },
     {
       "path": "publish-release.cjs",
-      "size": 9767,
-      "sha256": "efd604c7264b4e3cb12f29a23b79b93968b0da78bd3adf0627176a3f98a556e5"
+      "size": 9585,
+      "sha256": "c79fce3470ccbc2a5ba67608be99e1396f2a1d8754feeebfbf554138bcbedbd5"
     },
     {
       "path": "qa-dataset-tools.cjs",

@@ -1,3 +1,11 @@
+# 3.1.0 · Studio Lab
+
+数据集审查新增检测实验台。拖动预测框，调整置信度与重叠阈值，查看漏检、误检和重复检测。
+
+Drag detections, tune confidence and overlap thresholds and inspect misses, duplicates and false positives in the dataset lab.
+
+[Release](https://github.com/Zeruik/zth-studio-forge/releases/tag/v3.1.0) · SHA256SUMS.txt
+
 # 3.0.1 维护记录与后续计划
 
 3.0.1 已发布：[Release](https://github.com/Zeruik/zth-studio-forge/releases/tag/v3.0.1)。发布标签提交：`1e50b61f60b08cc82ad4006b9e977582d517fc3b`。本文件是发布后的文档更新；精确构建输入请使用发布标签。

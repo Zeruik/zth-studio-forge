@@ -1,4 +1,18 @@
-# ZTH Studio Forge 3.0.1
+# ZTH Studio Forge 3.1.0
+
+## [3.1.0 · Studio Lab](https://github.com/Zeruik/zth-studio-forge/releases/tag/v3.1.0)
+
+数据集审查新增检测实验台。拖动预测框，调整置信度与重叠阈值，查看漏检、误检和重复检测。
+
+Drag detections, tune confidence and overlap thresholds and inspect misses, duplicates and false positives in the dataset lab.
+
+升级前请先导出备份。实验使用本地教学数据，不能代替实物验收。
+
+Back up your projects before upgrading. Teaching simulations do not certify hardware.
+
+**理工阿白菌 / TechABJ · 赋形造物工作室**
+
+---
 
 工程环境、可复现项目与视觉数据审查。
 
