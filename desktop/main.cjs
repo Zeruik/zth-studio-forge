@@ -15,18 +15,18 @@ function handle(name,fn){ipcMain.handle(name,async(e,...args)=>{if(!trusted(e))t
 if(!app.requestSingleInstanceLock())app.quit();else{
  app.on('second-instance',()=>{if(win){win.show();if(win.isMinimized())win.restore();win.focus();}});
  app.whenReady().then(async()=>{
-  Menu.setApplicationMenu(null);session.defaultSession.setPermissionRequestHandler((_w,_p,reply)=>reply(false));
-  session.defaultSession.webRequest.onHeadersReceived((details,reply)=>reply({responseHeaders:{...details.responseHeaders,'Content-Security-Policy':["default-src 'self' data: blob:; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'none'; object-src 'none'; frame-src 'none'"]}}));
+  Menu.setApplicationMenu(null);const visionHost=require('../vision/vision-host.cjs').install({session,ipcMain,app,dialog,BrowserWindow});
+  session.defaultSession.webRequest.onHeadersReceived((details,reply)=>reply({responseHeaders:{...details.responseHeaders,'Content-Security-Policy':["default-src 'self' data: blob:; script-src 'self'; media-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'none'; object-src 'none'; frame-src 'none'"]}}));
   fs.mkdirSync(app.getPath('userData'),{recursive:true,mode:0o700});
   if(fs.lstatSync(app.getPath('userData')).isSymbolicLink())throw Error('PROFILE_DIRECTORY_LINK');if(process.platform!=='win32')fs.chmodSync(app.getPath('userData'),0o700);
   const display=windowPreferences({file:path.join(app.getPath('userData'),'window.json'),screen,width:1440,height:960});
   win=display.attach(new BrowserWindow({...display.bounds,show:false,backgroundColor:config.background||'#f6f3ed',icon:process.platform==='linux'&&app.isPackaged?path.join(path.dirname(process.execPath),'app.png'):path.join(__dirname,'icon.ico'),webPreferences:{preload:path.join(__dirname,'preload.cjs'),nodeIntegration:false,contextIsolation:true,sandbox:true,webSecurity:true}}));
   handle('studio:interface',value=>value===undefined?display.info():display.setZoom(value));
   if(process.platform==='darwin')Menu.setApplicationMenu(Menu.buildFromTemplate([{role:'appMenu'},{role:'editMenu'},{label:'显示 / View',submenu:[{label:'放大 / Zoom in',click:()=>display.setZoom(Math.min(1.5,display.info().zoom+.1))},{label:'缩小 / Zoom out',click:()=>display.setZoom(Math.max(.75,display.info().zoom-.1))},{label:'实际大小 / Actual size',click:()=>display.setZoom(1)},{role:'togglefullscreen'}]},{role:'windowMenu'}]));
-  win.once('ready-to-show',()=>win.show());
+  visionHost.authorize(win,require('url').pathToFileURL(entry).href);win.once('ready-to-show',()=>win.show());
   win.webContents.setWindowOpenHandler(({url})=>{external(url);return{action:'deny'};});
   win.webContents.on('will-attach-webview',e=>e.preventDefault());
-  session.defaultSession.setPermissionCheckHandler(()=>false);
+  
   win.on('close',e=>{
    const job=service?.activeJob?.();if(!job||allowBusyClose)return;
    e.preventDefault();const choice=dialog.showMessageBoxSync(win,{type:'warning',title:config.name,buttons:['继续等待 / Keep open','请求停止并等待 / Stop after this step','仍然退出 / Exit anyway'],defaultId:0,cancelId:0,noLink:true,message:'环境任务仍在执行。An environment task is running.',detail:'建议请求停止并等待当前安装步骤结束。直接退出可能留下未完成的下载或包安装；已经完成的系统变化不会自动回滚。\nRequest cancellation and wait for the current installer step. Exiting now may leave partial state; completed changes are not reversed.'});

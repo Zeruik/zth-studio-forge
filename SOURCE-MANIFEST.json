@@ -1,11 +1,11 @@
 {
   "product": "forge",
-  "version": "3.1.0",
+  "version": "3.2.0",
   "files": [
     {
       "path": ".gitattributes",
-      "size": 60,
-      "sha256": "71495537d9dda2380aad692f74334c44e1fd391db98eba85cb0a733c8c6d2d9a"
+      "size": 150,
+      "sha256": "7c494e1360441ed2b08dd10dfb8179919b6fe83346770213bfdc9ac172839752"
     },
     {
       "path": ".github/workflows/native-desktop.yml",
@@ -14,8 +14,8 @@
     },
     {
       "path": ".github/workflows/portable-regression.yml",
-      "size": 1076,
-      "sha256": "94bf3772270077e91f230d23a89043a62bebba0ff7f535c9cb127066e1317624"
+      "size": 1105,
+      "sha256": "45b8be42fe8375f840b746174675342f2a1309952d20d65ce418f683e24c1737"
     },
     {
       "path": ".github/workflows/publish-release.yml",
@@ -29,8 +29,8 @@
     },
     {
       "path": ".gitignore",
-      "size": 158,
-      "sha256": "0557b19135ed2659e98f1dc6febbb1b7fa1b2bbaa908a254fa17cbbe43cbe11c"
+      "size": 234,
+      "sha256": "094d896cd7d9a43e11a46c14f325ec91aab0b1cabc61004a08c76d632785009d"
     },
     {
       "path": "API.md",
@@ -39,8 +39,8 @@
     },
     {
       "path": "APP-FILES.json",
-      "size": 759,
-      "sha256": "98672be937c604814fde14f9347d204a3c0278e38d9f8696e698a946fcf5ed0d"
+      "size": 1189,
+      "sha256": "47e70bc86d48fb15fe704128abac7af7c091bfa73b7fbe7555604eea4aa20277"
     },
     {
       "path": "CI-ACTIONS.json",
@@ -54,23 +54,23 @@
     },
     {
       "path": "NEXT-RELEASE.md",
-      "size": 1611,
-      "sha256": "8a2e1bd78b0b092dd746c8041162251c9ddef1f69a7f4080a06adb58e8dd25a5"
+      "size": 1918,
+      "sha256": "c6ba4507313ec288c8e7290df6a987cea3e52c07a0a42499460e70f242d628f0"
     },
     {
       "path": "README.md",
-      "size": 8902,
-      "sha256": "bef9a44297483dfb2b85f5aa52c45058e3553791f254c67adbc13a22b9879553"
+      "size": 9423,
+      "sha256": "454050a8c694e1770b6083fc21ca1d302df45a1cea8bdc858950672ecb084e29"
     },
     {
       "path": "THIRD-PARTY.md",
-      "size": 291,
-      "sha256": "72ed5accbd755f436af62332ca9d7a7e09ec854afddb3d817fa6c819ab0f919a"
+      "size": 1507,
+      "sha256": "7bf405cc6e65f760f562a0b30cb9dec886f01d606232709a5904205d32ee843c"
     },
     {
       "path": "app.js",
-      "size": 22221,
-      "sha256": "3ca42027f776732eeab703edaf3284315f49ec3568d333b86d737ca7a91413ca"
+      "size": 22840,
+      "sha256": "91516e7467e295b8e331a5241bbcdfd9505cc57e095d111fafa976bd8208e9f6"
     },
     {
       "path": "assets/fonts/NotoSansSC.ttf",
@@ -94,8 +94,8 @@
     },
     {
       "path": "build-product.cjs",
-      "size": 16870,
-      "sha256": "5b2eeee76127bb0175aa27c4ef52dde61724f296030102b34fd1d62f9ba539b1"
+      "size": 17255,
+      "sha256": "6aa82b0a5805c002f0dfc2570a2ad2edb580a9a25081f38693b108667c88bdd9"
     },
     {
       "path": "build-release.cjs",
@@ -134,8 +134,8 @@
     },
     {
       "path": "cross-platform.cjs",
-      "size": 17807,
-      "sha256": "6bfe8f88a0868d0393b28ca64c70a7850fc30e0b9bd62ea53ba13acb28c24292"
+      "size": 17918,
+      "sha256": "aa76c29a4bddd744faeb820f24e369964fc287907e0b1a6110cee1270320de68"
     },
     {
       "path": "cross-runtime-lock.json",
@@ -164,8 +164,8 @@
     },
     {
       "path": "desktop-shell.cjs",
-      "size": 9891,
-      "sha256": "f2ef73312834a8d5633b7014d5970a7b9cde55bdfb8a51e0137b489d36b5a9f0"
+      "size": 9948,
+      "sha256": "b5c50cf3e5819af6cc4521b30cb5a1f2c54a33c2bd49b96daa74b40c4c5bb607"
     },
     {
       "path": "desktop/icon.ico",
@@ -174,8 +174,8 @@
     },
     {
       "path": "desktop/main.cjs",
-      "size": 9891,
-      "sha256": "f2ef73312834a8d5633b7014d5970a7b9cde55bdfb8a51e0137b489d36b5a9f0"
+      "size": 9948,
+      "sha256": "b5c50cf3e5819af6cc4521b30cb5a1f2c54a33c2bd49b96daa74b40c4c5bb607"
     },
     {
       "path": "desktop/platform.cjs",
@@ -184,8 +184,8 @@
     },
     {
       "path": "desktop/preload.cjs",
-      "size": 1669,
-      "sha256": "09e02772419b717db25ddb0b8f40593aa9387d35574c0b6d02101a37579d79fd"
+      "size": 1895,
+      "sha256": "3024ca1b8665f53fec0ef3486c3f219ac52c3fad240ce4a3f1e6a6b1e496501b"
     },
     {
       "path": "desktop/profile-directory.cjs",
@@ -214,8 +214,8 @@
     },
     {
       "path": "index.html",
-      "size": 2222,
-      "sha256": "8e18d1ffc8d7ff088a4072e3786bc5399cf51f833c5f9a54a9d2f85d0b8d1fbe"
+      "size": 2447,
+      "sha256": "3e803f2941a28230a986e46001a8818432f374228c233cb501a11f8c221d37bf"
     },
     {
       "path": "installer-template.cjs",
@@ -245,7 +245,7 @@
     {
       "path": "package.json",
       "size": 148,
-      "sha256": "7a210de49a76c79640d0d0c8def9bcbce5e64e334aa2a916f8ff6193dba4483a"
+      "sha256": "bdb59506cb2b0c5ef2210caa9052daf06e043c2c67bbf852300f8732a92cf411"
     },
     {
       "path": "platform.cjs",
@@ -254,13 +254,13 @@
     },
     {
       "path": "preload.cjs",
-      "size": 1669,
-      "sha256": "09e02772419b717db25ddb0b8f40593aa9387d35574c0b6d02101a37579d79fd"
+      "size": 1895,
+      "sha256": "3024ca1b8665f53fec0ef3486c3f219ac52c3fad240ce4a3f1e6a6b1e496501b"
     },
     {
       "path": "product.json",
       "size": 542,
-      "sha256": "5accffb5fae5dfe6dbc7be98b684b3e66502e82c0526f274e006545fdf10fbcf"
+      "sha256": "70eaca5bef753ec36a80348bb69b0ea8feb8ad4ec389c21a1dc5dc76b1d34892"
     },
     {
       "path": "profile-directory.cjs",
@@ -269,8 +269,8 @@
     },
     {
       "path": "publish-release.cjs",
-      "size": 9585,
-      "sha256": "c79fce3470ccbc2a5ba67608be99e1396f2a1d8754feeebfbf554138bcbedbd5"
+      "size": 9517,
+      "sha256": "3033c3bf703d7cf4dc4fc307db9c28ff004d5107b0b156510ebae1661537133c"
     },
     {
       "path": "qa-dataset-tools.cjs",
@@ -318,6 +318,11 @@
       "sha256": "5959169e751995c02f58215dba9c8047130e54f364ce36352b952db6e61ecb76"
     },
     {
+      "path": "qa-vision.cjs",
+      "size": 1302,
+      "sha256": "2e4868787a219871bb74194c55e7b4926f2e3d02d60108b9be46e95a83d3b93a"
+    },
+    {
       "path": "qa-window-preferences.cjs",
       "size": 3652,
       "sha256": "272cbb53d9ed3faf6d9de4421ab0204e70cdf00e1ccf6ea3816c96a3d3002a09"
@@ -351,6 +356,81 @@
       "path": "typography.css",
       "size": 349,
       "sha256": "41836d27df6b3f6e65c5552ba4a53c361aa1e7d1a656b20ff4691670bd6e491c"
+    },
+    {
+      "path": "vision/Banana-Single.jpg",
+      "size": 2085213,
+      "sha256": "fe23c58652b3da3471fd86bf333aa27b45f2d9238ad03b42f4dfc795acf3954c"
+    },
+    {
+      "path": "vision/NOTICES.md",
+      "size": 1215,
+      "sha256": "6df829c7671cd1aa3fae4b93b6e23c3d69288a9430cc08261fa848a6611b02be"
+    },
+    {
+      "path": "vision/ORT-LICENSE.txt",
+      "size": 1073,
+      "sha256": "2f07c72751aed99790b8a4869cf2311df85a860b22ded05fa22803587a48922c"
+    },
+    {
+      "path": "vision/ORT-ThirdPartyNotices.txt",
+      "size": 338088,
+      "sha256": "143764b952fdb1a7c69ce653bfba74a7744d6a8a573bfb73e235fba356c83de3"
+    },
+    {
+      "path": "vision/YOLOX-LICENSE.txt",
+      "size": 11371,
+      "sha256": "0ec3668d3274bcf29e8a29e9576d5a2cd96fc78d3c5bec4387355a796e5d9088"
+    },
+    {
+      "path": "vision/annotations.js",
+      "size": 5339,
+      "sha256": "cf8fb6abdc88bdcbe7097d168c36a8dee479166b8ecbd8f9b4d7b1a4e7141667"
+    },
+    {
+      "path": "vision/detector.cjs",
+      "size": 3431,
+      "sha256": "2282fa4bb12e1c2b74ed954f27c881ed9feb90107638712812e40942d2acc2ae"
+    },
+    {
+      "path": "vision/geometry.js",
+      "size": 7515,
+      "sha256": "b5fbb7028327b71f3107719b13c267c9f3554cb2266a2882742ad4b3875f9597"
+    },
+    {
+      "path": "vision/ort-wasm-simd-threaded.mjs",
+      "size": 24738,
+      "sha256": "30ed0b5cd1182ede931fea448afb567d4dc705ec957af09f108a2be5f770dac3"
+    },
+    {
+      "path": "vision/ort-wasm-simd-threaded.wasm",
+      "size": 14848852,
+      "sha256": "4b884c203b0fa48d057be3332c65513ff85aa3c5bddd6946acc0fab7ecda001d"
+    },
+    {
+      "path": "vision/ort.wasm.min.js",
+      "size": 53796,
+      "sha256": "b8a78c408c40da65fdc8ba0846f7b2948e92a4c6d6b23cc8e4165e428ad95443"
+    },
+    {
+      "path": "vision/station.css",
+      "size": 6461,
+      "sha256": "8fa1a13327ce1185b3e037f879ff919a81a572c44a97ac4d333dc6d5db82faaf"
+    },
+    {
+      "path": "vision/station.js",
+      "size": 44728,
+      "sha256": "e3018edef6ea0b11499f44429ff887e01c5e3f444197ceb71c45541e14f9b9c4"
+    },
+    {
+      "path": "vision/vision-host.cjs",
+      "size": 3838,
+      "sha256": "cadf535f6fc6bb7009838b2d4c3b0836302ab7a5f91f0aad408a283ded01fa77"
+    },
+    {
+      "path": "vision/yolox.onnx",
+      "size": 35858002,
+      "sha256": "c5c2d13e59ae883e6af3b45daea64af4833a4951c92d116ec270d9ddbe998063"
     },
     {
       "path": "window-preferences.cjs",

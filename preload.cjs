@@ -15,3 +15,9 @@ contextBridge.exposeInMainWorld('studioForge',{
  importCache:options=>ipcRenderer.invoke('forge:importCache',options),
  onProgress:callback=>{if(typeof callback!=='function')throw Error('CALLBACK_REQUIRED');const listener=(_e,value)=>callback(value);ipcRenderer.on('forge:progress',listener);return()=>ipcRenderer.removeListener('forge:progress',listener);}
 });
+
+contextBridge.exposeInMainWorld('zthVision',{
+ camera:request=>ipcRenderer.invoke('vision:camera',request===true),
+ sample:()=>ipcRenderer.invoke('vision:sample'),
+ detect:input=>ipcRenderer.invoke('vision:detect',input)
+});

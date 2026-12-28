@@ -32,5 +32,20 @@
   "desktop/platform.cjs",
   "desktop/window-preferences.cjs",
   "desktop/profile-directory.cjs",
-  "desktop/icon.ico"
+  "desktop/icon.ico",
+  "vision/detector.cjs",
+  "vision/vision-host.cjs",
+  "vision/yolox.onnx",
+  "vision/Banana-Single.jpg",
+  "vision/YOLOX-LICENSE.txt",
+  "vision/ORT-LICENSE.txt",
+  "vision/ORT-ThirdPartyNotices.txt",
+  "vision/ort.wasm.min.js",
+  "vision/ort-wasm-simd-threaded.mjs",
+  "vision/ort-wasm-simd-threaded.wasm",
+  "vision/NOTICES.md",
+  "vision/geometry.js",
+  "vision/annotations.js",
+  "vision/station.js",
+  "vision/station.css"
 ]

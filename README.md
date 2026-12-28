@@ -1,4 +1,18 @@
-# ZTH Studio Forge 3.1.0
+# ZTH Studio Forge 3.2.0
+
+## [3.2.0 · Studio Lab](https://github.com/Zeruik/zth-studio-forge/releases/tag/v3.2.0)
+
+视觉与标注新增本地视频采集、YOLOX 检测、批量框选、数据集 ZIP 与标定交接。
+
+Local video, YOLOX inference, editable boxes, dataset ZIPs and calibration tickets.
+
+升级前请先导出备份。实验使用本地教学数据，不能代替实物验收。
+
+Back up your projects before upgrading. Teaching simulations do not certify hardware.
+
+**理工阿白菌 / TechABJ · 赋形造物工作室**
+
+---
 
 ## [3.1.0 · Studio Lab](https://github.com/Zeruik/zth-studio-forge/releases/tag/v3.1.0)
 

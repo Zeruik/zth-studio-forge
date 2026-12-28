@@ -1,3 +1,11 @@
+# 3.2.0 · Studio Lab
+
+视觉与标注新增本地视频采集、YOLOX 检测、批量框选、数据集 ZIP 与标定交接。
+
+Local video, YOLOX inference, editable boxes, dataset ZIPs and calibration tickets.
+
+[Release](https://github.com/Zeruik/zth-studio-forge/releases/tag/v3.2.0) · SHA256SUMS.txt
+
 # 3.1.0 · Studio Lab
 
 数据集审查新增检测实验台。拖动预测框，调整置信度与重叠阈值，查看漏检、误检和重复检测。

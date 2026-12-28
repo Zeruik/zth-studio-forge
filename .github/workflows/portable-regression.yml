@@ -21,6 +21,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          node qa-vision.cjs
           npm ci --prefix build-runtime --no-audit --no-fund
           node qa.cjs
           node qa-native-environment.cjs
